@@ -1,5 +1,5 @@
 package com.javarush.domain;
-
+//
 import jakarta.persistence.*;
 import org.hibernate.annotations.Type;
 
